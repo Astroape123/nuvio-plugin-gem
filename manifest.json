@@ -5,10 +5,18 @@
     {
       "id": "myprovider",
       "name": "My Custom Provider",
+      "description": "My personal scraper.",
       "version": "1.0.0",
-      "filename": "providers/myprovider.js",
+      "author": "Astroape123",
       "supportedTypes": ["movie", "tv"],
-      "enabled": true
+      "filename": "providers/myprovider.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": ["en"],
+      "formats": ["mp4", "mkv", "m3u8"],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
     }
   ]
 }
