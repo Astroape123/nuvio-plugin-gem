@@ -1,0 +1,9 @@
+[
+  {
+    "id": "myprovider",
+    "name": "My Custom Provider",
+    "filename": "providers/myprovider.js",
+    "supportedTypes": ["movie", "tv"],
+    "enabled": true
+  }
+]
