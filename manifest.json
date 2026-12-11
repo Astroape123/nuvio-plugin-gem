@@ -1,9 +1,13 @@
-[
-  {
-    "id": "myprovider",
-    "name": "My Custom Provider",
-    "filename": "providers/myprovider.js",
-    "supportedTypes": ["movie", "tv"],
-    "enabled": true
-  }
-]
+{
+  "name": "My Nuvio Repository",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "myprovider",
+      "name": "My Custom Provider",
+      "filename": "providers/myprovider.js",
+      "supportedTypes": ["movie", "tv"],
+      "enabled": true
+    }
+  ]
+}
