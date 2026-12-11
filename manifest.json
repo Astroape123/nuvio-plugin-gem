@@ -5,6 +5,7 @@
     {
       "id": "myprovider",
       "name": "My Custom Provider",
+      "version": "1.0.0",
       "filename": "providers/myprovider.js",
       "supportedTypes": ["movie", "tv"],
       "enabled": true
